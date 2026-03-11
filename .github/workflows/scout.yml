@@ -1,9 +1,8 @@
 name: Phone Scout 24/7
 on:
+  workflow_dispatch:
   schedule:
-    - cron: '0 * * * *' # Wakes up every hour on the hour
-  workflow_dispatch:      # Allows you to click "Run" manually for testing
-
+    - cron: '0 * * * *'
 jobs:
   run-scout:
     runs-on: ubuntu-latest
